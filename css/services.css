@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin-right: 30px;
+}
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    background: linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%);
+    font-size: 1.5rem;
+    padding: 6px 12px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.navbar a:hover {
+    opacity: 0.8;
+    color: #000000;
+    text-decoration: dotted;
+}
+
+.services-hero {
+    text-align: center;
+    margin-bottom: 50px;
+    padding: 40px 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.services-hero h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.services-hero p {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 40px;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card a {
+    text-decoration: none;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.card h3 {
+    color: #007bff;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.cta-section {
+    background-color: #007bff;
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 40px;
+}
+
+.cta-section h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.cta-button {
+    background-color: white;
+    color: #007bff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #f0f0f0;
+}
+
+.cta-button a {
+    color: blue;
+    text-decoration: none;
+}
+
+.cta-button a:hover {
+    color: black;
+}
+
+
+footer {
+    background-color: #2965a0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 16px;
+}
